@@ -237,7 +237,6 @@ jobs:
           workflow: ${{ steps.gate.outputs.workflow }}
           job: ${{ github.job }}
           gates: ${{ steps.gate.outputs.line }}
-        if: ${{ steps.reuse.outputs.reused != 'true' }}
       # pre-push-run-tests-js runs whichever gate scripts the package defines,
       # cheapest first; --if-present mirrors "only what the repo declares".
       # In `rnd` the push gate dropped it, so nothing covers these here.
